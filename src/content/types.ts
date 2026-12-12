@@ -33,5 +33,9 @@ export type ServicePageContent = {
   sections: readonly ContentSection[];
   faq: readonly FaqItem[];
   related: readonly RelatedLink[];
+  band: {
+    title: string;
+    text: string;
+  };
   includeLausanne?: boolean;
 };

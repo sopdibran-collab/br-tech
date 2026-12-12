@@ -3,26 +3,26 @@ import type { ServicePageContent } from "@/content/types";
 
 export const servicesHub = {
   title: "Services de ventilation",
-  description: `Installation, VMC double flux et dépannage de ventilation à Renens et dans les ${site.serviceZone.display}. Entretien préventif et contrats de maintenance.`,
+  description: `Installation, VMC double flux et dépannage à Renens et dans les ${site.serviceZone.display}. Entretien des filtres et contrôle des débits.`,
   h1: "Installation, double flux et dépannage",
-  lead: `BR Tech Sàrl conçoit, pose et dépanne les réseaux de ventilation depuis Renens, dans les ${site.serviceZone.display}. Trois portes d’entrée : installation neuve, VMC double flux, dépannage. L’entretien préventif fait l’objet d’une offre dédiée. Spécialistes ventilation — offre limitée à l’air.`,
+  lead: `BR Tech Sàrl étudie, pose et dépanne la ventilation depuis Renens, dans les ${site.serviceZone.display}. Installation, VMC double flux et dépannage. L’entretien est un contrat séparé.`,
   live: [
     {
       title: "Installation",
       href: "/services/installation",
-      text: "Réseaux neufs, calage sur le cahier des charges, pose de gaines et bouches, mise en service mesurée — depuis Renens.",
+      text: "Monobloc, gaines et bouches, en neuf ou en remplacement. Débits mesurés à la mise en service.",
       icon: "flow",
     },
     {
       title: "VMC double flux",
       href: "/services/double-flux",
-      text: "Insufflation et extraction avec récupération de chaleur, dimensionnées selon le bâtiment.",
+      text: "Insufflation, extraction et récupération de chaleur. Débits réglés selon les locaux.",
       icon: "doubleFlux",
     },
     {
       title: "Dépannage",
       href: "/services/depannage",
-      text: "Diagnostic et remise en service d’un réseau d’air. Le délai d’intervention est fixé après le diagnostic.",
+      text: "Diagnostic, réparation de gaines ou de bouches, remise en service. Le délai est fixé après le diagnostic.",
       icon: "wrench",
     },
   ],
@@ -30,91 +30,90 @@ export const servicesHub = {
     {
       title: "Remplacement / rénovation",
       href: "/contact?type=renovation",
-      text: "Reprise ou remplacement d’une installation existante — décrivez le bâtiment.",
+      text: "Reprise d’une installation existante. Décrivez le bâtiment et ce qui est déjà en place.",
       icon: "building",
     },
     {
       title: "Simple flux / extraction",
       href: "/contact?type=extraction",
-      text: "Extraction d’air vicié lorsque le double flux n’est pas adapté au projet.",
+      text: "Extraction de l’air vicié lorsque le bâtiment ne se prête pas au double flux.",
       icon: "flow",
     },
     {
       title: "Étude / devis / planification",
       href: "/contact?type=etude",
-      text: "Analyse du besoin, élaboration de plans et devis — avant la pose.",
+      text: "Analyse du besoin, plans et devis, avant la pose.",
       icon: "clipboard",
     },
     {
       title: "Nettoyage de conduits",
       href: "/contact?type=nettoyage",
-      text: "Hygiène des réseaux aérauliques, intégrée au devis ou au contrat d’entretien selon le besoin.",
+      text: "Nettoyage des gaines, chiffré à part ou inclus dans le contrat d’entretien.",
       icon: "filter",
     },
     {
       title: "Réparation conduits / bouches",
       href: "/contact?type=reparation",
-      text: "Remise en état ciblée des gaines et des bouches après diagnostic.",
+      text: "Gaines et bouches remises en état après diagnostic.",
       icon: "wrench",
     },
   ],
   maintenance: {
     title: "Maintenance",
     href: "/maintenance",
-    text: "Entretien préventif et contrat : filtres, débits et suivi dans le temps.",
+    text: "Contrat : rythme des passages, filtres, contrôle des débits, compte-rendu.",
     icon: "filter",
+  },
+  band: {
+    title: "Demander un devis",
+    text: "Précisez le bâtiment et le travail : pose, double flux, dépannage ou entretien.",
   },
 } as const;
 
 export const installationPage: ServicePageContent = {
   path: "/services/installation",
   title: "Installateur ventilation Suisse romande",
-  description: `BR Tech Sàrl installe la ventilation à Renens et dans les ${site.serviceZone.display} : relevé, pose, mise en service mesurée. Devis après visite technique.`,
+  description: `Pose de ventilation à Renens et dans les ${site.serviceZone.display} : gaines, bouches, monobloc, mesures de débit. Devis après visite.`,
   h1: "Installation de ventilation à Renens et en Suisse romande",
-  lead: `BR Tech Sàrl installe des systèmes de ventilation depuis Renens, dans les ${site.serviceZone.display} : relevé, calage sur le cahier des charges, pose de gaines et bouches, mise en service mesurée. Particuliers, immeubles, tertiaire et industrie. Le devis suit la visite technique. Offre limitée à l’air — pas le CVC généraliste.`,
+  lead: `Pose de réseaux neufs ou en remplacement : monobloc double flux ou extraction, gaines, bouches, réglage des débits à la mise en service. BR Tech Sàrl intervient depuis Renens, dans les ${site.serviceZone.display}, pour des logements, des immeubles, des bureaux et des sites industriels. Le devis suit la visite.`,
   serviceName: "Installation de ventilation",
   contactType: "installation",
   includeLausanne: true,
   audience: {
     professionals:
-      "Lot air calé sur le cahier des charges, interlocuteur unique, mise en service mesurée — pour architectes, régies, entreprises générales, promoteurs et industrie.",
+      "Pose selon le cahier des charges : monobloc, gaines, bouches. À la réception : mesures de débit, schéma et PV.",
     individuals:
-      "Une installation claire, des débits réglés, un chantier rangé. Nous expliquons le périmètre avant de poser.",
+      "En logement : visite, devis, pose du réseau et réglage des débits. Le périmètre est écrit avant le début des travaux.",
   },
   sections: [
     {
-      title: "Ce que nous posons",
+      title: "Réseau",
       answer:
-        "Réseaux d’air neufs ou en rénovation : caissons, gaines, bouches d’extraction et d’insufflation, simple ou double flux selon le projet.",
-      body: "Le système suit l’usage du bâtiment et le cahier des charges : débits, chemins de gaines, accès pour l’entretien. Nous coordonnons les interfaces avec le second œuvre lorsque le planning le demande. Pour une VMC double flux comme intention principale, voir la page dédiée. Nous ne traitons pas le chauffage, la climatisation ni la plomberie.",
+        "Caisson ou monobloc, gaines, bouches d’extraction et d’insufflation. Simple flux ou double flux, selon le bâtiment et le dossier.",
+      body: "Les débits, le chemin des gaines et l’accès pour l’entretien viennent du relevé et du cahier des charges. Le cas avec récupération de chaleur est détaillé sur la page VMC double flux.",
     },
     {
-      title: "Comment ça se passe",
+      title: "Visite, pose, réception",
       answer:
-        "Contact, visite technique, offre écrite, pose, mise en service mesurée, puis proposition d’entretien.",
-      body: "Après le relevé, l’offre décrit le périmètre, les hypothèses et le planning prévisionnel. Le délai d’intervention est fixé une fois le besoin compris. Sur le chantier : pose du réseau, raccordements, contrôle des accès maintenance. À la réception : mesures de débit, schéma et PV de mise en service. Un plan d’entretien peut ensuite être proposé — voir l’offre maintenance.",
+        "Contact, visite technique, offre écrite, pose, mise en service, puis entretien si un contrat est conclu.",
+      body: "L’offre décrit le périmètre, les hypothèses et le planning. Sur le chantier : pose du réseau, raccordements, accès conservés pour la maintenance. À la réception : mesures de débit, schéma et PV de mise en service.",
     },
     {
-      title: "Cadre normatif (référence métier)",
+      title: "Normes du dossier",
       answer:
-        "Les installations de ventilation mécanique s’inscrivent notamment dans le cadre SIA 382/1 (bases et exigences ; édition 2025, qui remplace celle de 2014), SIA 382/5:2021 pour les bâtiments d’habitation (qui remplace la SIA 2023), et SIA 180 pour la protection thermique, l’humidité et le climat intérieur.",
-      body: "Ces normes servent de cadre au projet et au cahier des charges. Nous intervenons aussi dans le cadre de projets SIA et de bâtiments Minergie lorsque le dossier le prévoit. Les exigences énergétiques cantonales s’appliquent au bâtiment selon le dossier — nous nous référons au texte du projet.",
+        "SIA ou Minergie, quand le dossier du projet le prévoit.",
+      body: "Les dossiers de ventilation renvoient en pratique à la SIA 382/1, à la SIA 180 (humidité et climat intérieur) et, en habitation, à la SIA 382/5. Nous suivons ce que le cahier des charges retient.",
     },
     {
-      title: "Livrables",
-      answer:
-        "Mesures de débit, schéma, PV de mise en service, chantier rangé, proposition de plan d’entretien.",
-      body: `Vous disposez d’une trace écrite des réglages et du périmètre réalisé. Notre siège à Renens (${formatAddressInline()}) ancre l’intervention dans la zone. Nous ne livrons pas de lot chauffage ni d’audit énergétique hors ventilation.`,
+      title: "Documents de réception",
+      answer: "Mesures de débit, schéma, PV de mise en service.",
+      body: `Siège : ${formatAddressInline()}, Renens. Un plan d’entretien peut être proposé après la réception.`,
     },
   ],
   faq: [
     {
       q: "Quelle norme suisse concerne la ventilation des logements ?",
-      a: "Le cadre métier cite notamment la SIA 382/1 (ventilation mécanique — bases et exigences ; édition 2025) et, pour l’habitation, la SIA 382/5:2021. L’humidité et le climat intérieur relèvent aussi de la SIA 180. Ces références cadrent le projet et le cahier des charges.",
-    },
-    {
-      q: "BR Tech fait-elle aussi chauffage ou plomberie ?",
-      a: "Non : l’offre est la ventilation et l’entretien associé — pas de chauffage, ni de climatisation, ni de plomberie.",
+      a: "Les dossiers d’habitation renvoient en pratique à la SIA 382/5, avec la SIA 382/1 et la SIA 180 pour l’humidité et le climat intérieur. Nous appliquons ce que le cahier des charges retient.",
     },
     {
       q: "Où intervenez-vous pour une installation ?",
@@ -122,7 +121,7 @@ export const installationPage: ServicePageContent = {
     },
     {
       q: "Une régie ou un immeuble peut-il demander un devis ventilation ?",
-      a: "Oui. Le devis suit la compréhension du besoin, et une visite technique si elle est nécessaire. Étude et élaboration de plans sur demande.",
+      a: "Oui. Le devis suit la compréhension du besoin, et une visite si le bâtiment doit être vu. Étude et plans sur demande.",
     },
   ],
   related: [
@@ -131,6 +130,10 @@ export const installationPage: ServicePageContent = {
     { label: "Dépannage", href: "/services/depannage" },
     { label: "Maintenance", href: "/maintenance" },
   ],
+  band: {
+    title: "Chiffrer une installation",
+    text: "Lieu du chantier, type de bâtiment, neuf ou remplacement.",
+  },
 };
 
 function formatAddressInline() {
@@ -140,72 +143,71 @@ function formatAddressInline() {
 export const doubleFluxPage: ServicePageContent = {
   path: "/services/double-flux",
   title: "VMC double flux Suisse romande",
-  description: `Installation de VMC double flux dans les ${site.serviceZone.display}, depuis Renens. Récupération de chaleur selon le bâtiment et la pose.`,
+  description: `Pose et réglage de VMC double flux (monobloc, récupération de chaleur) dans les ${site.serviceZone.display}, depuis Renens.`,
   h1: "VMC double flux en Suisse romande",
-  lead: `Une VMC double flux insuffle et extrait l’air, en général avec récupération de chaleur. BR Tech Sàrl l’installe depuis Renens, dans les ${site.serviceZone.display}, pour le logement, l’immeuble et le tertiaire. Le gain énergétique dépend du bâtiment et de la pose.`,
+  lead: `Une VMC double flux insuffle l’air neuf et extrait l’air vicié. Un échangeur récupère la chaleur de l’air extrait. BR Tech Sàrl pose et règle ces monoblocs depuis Renens, dans les ${site.serviceZone.display}, pour des logements, des immeubles et des bureaux. Le gain dépend du bâtiment et de la pose.`,
   serviceName: "Installation de VMC double flux",
   contactType: "double-flux",
   includeLausanne: true,
   audience: {
     professionals:
-      "Récupération de chaleur et débits calés sur le projet architectural — interlocuteur unique sur le lot air pour architectes, régies, EG et promoteurs.",
+      "Débits et récupération de chaleur selon les plans. Offre, pose, mesures à la mise en service.",
     individuals:
-      "Air renouvelé, moins de pertes de chaleur liées au renouvellement d’air, confort au quotidien — le gain dépend du bâtiment et de la pose.",
+      "Air neuf insufflé, air vicié extrait, chaleur reprise sur l’extrait. Le résultat dépend de l’étanchéité du logement et du réglage des débits.",
   },
   sections: [
     {
       title: "Simple flux ou double flux",
       answer:
-        "Le simple flux extrait l’air vicié et laisse entrer l’air neuf par des entrées ; le double flux insuffle et extrait, en général avec récupération de chaleur sur l’air extrait.",
-      body: "Le choix dépend de l’étanchéité du bâtiment, du confort visé et du cahier des charges. Nous expliquons l’option retenue dans l’offre, sans jargon inutile. Lorsque le double flux n’est pas adapté, une extraction seule peut être étudiée — décrivez votre besoin via le contact.",
+        "Le simple flux extrait l’air vicié et laisse entrer l’air neuf par des entrées. Le double flux insuffle et extrait, en général avec récupération de chaleur sur l’air extrait.",
+      body: "Le choix dépend de l’étanchéité du bâtiment, des débits demandés et du cahier des charges. L’option retenue est écrite dans l’offre. Si la hauteur de faux plafond, l’accès ou le local technique empêchent le double flux, une extraction seule peut être chiffrée.",
     },
     {
-      title: "Efficacité énergétique",
+      title: "Récupération de chaleur",
       answer:
-        "Un double flux avec récupération de chaleur réduit les pertes liées au renouvellement d’air par rapport à une extraction sans récupération ; le gain dépend de l’installation et du bâtiment.",
-      body: "Les exigences énergétiques du bâtiment s’inscrivent dans le cadre cantonal applicable au projet. Nous nous référons au texte du dossier. Le dimensionnement et la mise en service mesurée conditionnent le résultat autant que le choix du caisson. Sur les bâtiments Minergie, le lot ventilation suit le cahier des charges du projet.",
+        "Un double flux avec récupération de chaleur réduit les pertes liées au renouvellement d’air par rapport à une extraction sans récupération. Le gain dépend de l’installation et du bâtiment.",
+      body: "Le caisson ne fait pas le résultat à lui seul : le dimensionnement, l’étanchéité des gaines et les débits mesurés à la mise en service comptent autant. Sur un dossier Minergie, la ventilation suit le cahier des charges du projet. Les exigences cantonales sont celles du dossier.",
     },
     {
-      title: "Pour quel bâtiment",
+      title: "Bâtiments",
       answer:
-        "Logement étanche, immeuble, petits tertiaires : le dimensionnement suit l’usage et les locaux.",
-      body: `Villa, copropriété ou bureaux : les débits, le caisson et les réseaux se calent sur les volumes, les chemins de gaines et l’accès entretien. Zone d’intervention : ${site.serviceZone.display}, depuis Renens. Nous ne traitons pas le chauffage, la climatisation ni la plomberie.`,
+        "Logement, immeuble ou petits bureaux : les débits suivent les locaux et l’usage.",
+      body: "Le monobloc, le diamètre des gaines et l’emplacement des bouches dépendent des volumes et de l’accès pour changer les filtres.",
     },
     {
-      title: "Pose, mise en service et livrables",
+      title: "Mise en service",
       answer:
-        "Réseaux, caisson, équilibrage des débits, mesures de débit, schéma, PV de mise en service, proposition de plan d’entretien.",
-      body: "Contact, visite ou lecture du projet, offre, pose, mise en service avec mesures, puis proposition d’entretien. Le planning et le rendement attendu s’appuient sur le relevé et les mesures réelles du bâtiment.",
+        "Pose des réseaux et du monobloc, équilibrage des débits, mesures, schéma, PV.",
+      body: "Contact, visite ou lecture des plans, offre, pose, puis mesures. Le planning s’appuie sur le relevé.",
     },
     {
-      title: "Cadre normatif (référence métier)",
+      title: "Habitation",
       answer:
-        "Pour l’habitation, la SIA 382/5:2021 traite de la ventilation mécanique dans les bâtiments d’habitation (elle remplace la SIA 2023). Les bases et exigences générales relèvent notamment de la SIA 382/1 (édition 2025). L’humidité et le climat intérieur s’inscrivent aussi dans la SIA 180.",
-      body: "Ces normes cadrent le projet et le cahier des charges.",
+        "En habitation, les dossiers renvoient en pratique à la SIA 382/5. La SIA 382/1 et la SIA 180 interviennent selon le projet.",
+      body: "Nous appliquons les références que le cahier des charges retient.",
     },
     {
       title: "Entretien",
-      answer:
-        "Filtres et débits se maintiennent par un suivi régulier.",
-      body: "Sans entretien, le double flux perd débit et hygiène de réseau. Voir l’offre maintenance.",
+      answer: "Les filtres et les débits se tiennent par des passages réguliers.",
+      body: "Un filtre encrassé fait chuter le débit. Le rythme est celui du fabricant et du contrat. Détail sur la page Maintenance.",
     },
   ],
   faq: [
     {
       q: "Quelle est la différence entre VMC simple flux et double flux ?",
-      a: "Le simple flux extrait l’air vicié et laisse entrer l’air neuf par des entrées ; le double flux insuffle et extrait, en général avec récupération de chaleur sur l’air extrait.",
+      a: "Le simple flux extrait l’air vicié et laisse entrer l’air neuf par des entrées. Le double flux insuffle et extrait, en général avec récupération de chaleur sur l’air extrait.",
     },
     {
       q: "La VMC double flux améliore-t-elle l’efficacité énergétique ?",
-      a: "Un double flux avec récupération de chaleur réduit les pertes liées au renouvellement d’air par rapport à une extraction sans récupération ; le gain dépend de l’installation et du bâtiment.",
+      a: "Un double flux avec récupération de chaleur réduit les pertes liées au renouvellement d’air par rapport à une extraction sans récupération. Le gain dépend de l’installation et du bâtiment.",
     },
     {
       q: "Quelle norme suisse s’applique à la VMC en habitation ?",
-      a: "Le cadre métier cite notamment la SIA 382/5:2021 pour la ventilation mécanique dans les bâtiments d’habitation, et la SIA 382/1 pour les bases et exigences. La SIA 180 couvre aussi humidité et climat intérieur.",
+      a: "Les dossiers d’habitation renvoient en pratique à la SIA 382/5. La SIA 382/1 et la SIA 180 (humidité, climat intérieur) complètent selon le projet.",
     },
     {
       q: "À quelle fréquence entretenir une VMC en Suisse ?",
-      a: "Il n’existe pas une fréquence légale unique : le rythme est fixé par le fabricant et le contrat d’entretien (souvent au moins un passage filtres par an en logement).",
+      a: "Il n’existe pas une fréquence légale unique. Le rythme est fixé par le fabricant et par le contrat d’entretien. En logement, le passage filtres est souvent annuel.",
     },
   ],
   related: [
@@ -213,4 +215,8 @@ export const doubleFluxPage: ServicePageContent = {
     { label: "Maintenance", href: "/maintenance" },
     { label: "Demander un devis", href: "/contact?type=double-flux" },
   ],
+  band: {
+    title: "Chiffrer un double flux",
+    text: "Logement, immeuble ou bureaux. Visite si les plans ne suffisent pas à poser le monobloc et les gaines.",
+  },
 };

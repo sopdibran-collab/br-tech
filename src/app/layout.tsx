@@ -31,11 +31,11 @@ const ibmPlexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "BR Tech Sàrl | Ventilation Suisse romande — Renens (VD)",
-    template: "%s — BR Tech Sàrl",
+    default: "BR Tech Sàrl | Ventilation Suisse romande, Renens (VD)",
+    template: "%s | BR Tech Sàrl",
   },
   description:
-    "BR Tech Sàrl installe et entretient la ventilation à Renens — Vaud, Fribourg, Genève, Neuchâtel et Valais. VMC, réseaux, entretien. Devis après visite technique.",
+    "BR Tech Sàrl installe, règle et entretient la ventilation depuis Renens (VD) : Vaud, Fribourg, Genève, Neuchâtel et Valais. Double flux, gaines, extraction, mise en service.",
   icons: { icon: "/favicon.svg" },
   openGraph: {
     locale: "fr_CH",

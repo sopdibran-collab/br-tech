@@ -15,7 +15,7 @@ export function pageMeta({
     description,
     alternates: { canonical: path },
     openGraph: {
-      title: `${title} — ${site.legalName}`,
+      title: `${title} | ${site.legalName}`,
       description,
       url: path,
       locale: "fr_CH",

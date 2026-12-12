@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   ...pageMeta({
     title: "Merci",
     description:
-      "Votre demande a bien été envoyée. BR Tech Sàrl vous répondra dans les meilleurs délais.",
+      "Votre demande est envoyée. BR Tech Sàrl répond du lundi au vendredi, de 7h00 à 17h00.",
     path: "/merci",
   }),
   robots: { index: false, follow: false },
@@ -22,12 +22,11 @@ export default function MerciPage() {
         Merci
       </h1>
       <p className="mt-5 text-[17px] text-ink">
-        Votre demande a bien été envoyée. Nous vous répondrons dans les meilleurs
-        délais.
+        Votre demande est envoyée. Nous répondons du lundi au vendredi, de 7h00
+        à 17h00.
       </p>
       <p className="mt-4 text-[15px] text-ink-secondary">
-        Pour une urgence ou un dépannage, vous pouvez aussi nous appeler
-        directement.
+        Pour un dépannage, le téléphone est le plus direct.
       </p>
 
       <div className="mt-10 border border-line bg-white p-6 md:p-8">

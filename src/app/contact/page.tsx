@@ -67,7 +67,7 @@ export default async function ContactPage({
               Horaires : {site.hours.display}.
             </p>
             <p className="mt-2 text-[14px] text-ink-secondary">
-              Carte : {address}.
+              Zone : {site.serviceZone.display}.
             </p>
           </div>
         </aside>

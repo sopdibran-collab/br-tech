@@ -68,8 +68,8 @@ export default function ServicesHubPage() {
         <ContentSection muted>
           <h2 className="text-[22px] font-semibold text-navy">Maintenance</h2>
           <p className="mt-3 text-[17px] text-ink">
-            L’entretien préventif et le contrat d’entretien font l’objet d’une
-            offre dédiée.
+            Le contrat d’entretien (filtres, débits, compte-rendu) est décrit à
+            part.
           </p>
           <p className="mt-3 text-[15px] text-ink-secondary">
             {servicesHub.maintenance.text}
@@ -91,8 +91,8 @@ export default function ServicesHubPage() {
         <ContentSection>
           <h2 className="text-[22px] font-semibold text-navy">Autres besoins</h2>
           <p className="mt-3 text-[17px] text-ink">
-            Remplacement, extraction, étude et plans, nettoyage ou réparation :
-            décrivez votre besoin, nous établissons le devis.
+            Remplacement, extraction, étude, nettoyage de gaines ou réparation :
+            décrivez le bâtiment pour établir le devis.
           </p>
           <ul className="mt-6 divide-y divide-line border-y border-line">
             {servicesHub.later.map((item) => (
@@ -115,10 +115,7 @@ export default function ServicesHubPage() {
           </ul>
         </ContentSection>
       </article>
-      <CtaBand
-        title="Un bâtiment à ventiler ?"
-        text="Décrivez le bâtiment, le besoin et le délai — nous revenons vers vous."
-      />
+      <CtaBand title={servicesHub.band.title} text={servicesHub.band.text} />
     </>
   );
 }

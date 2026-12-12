@@ -107,7 +107,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 h-16 border-b border-line bg-white md:h-[72px]">
       <div className="mx-auto flex h-full max-w-[1200px] items-center justify-between gap-4 px-5 md:px-8">
-        <Link href="/" className="flex shrink-0 items-center" aria-label="BR Tech — accueil">
+        <Link href="/" className="flex shrink-0 items-center" aria-label="BR Tech, accueil">
           <Image
             src="/logo/horizontal.svg"
             alt=""

@@ -87,7 +87,7 @@ export function ServiceArticle({
                 Professionnels
               </h3>
               <p className="mt-1 text-[13px] text-ink-secondary">
-                Promoteurs · architectes · régies
+                Régies, architectes, entreprises générales
               </p>
               <p className="mt-3 text-[15px] text-ink-secondary">
                 {content.audience.professionals}
@@ -159,15 +159,15 @@ export function ServiceArticle({
       </article>
       {isDepannage ? (
         <CtaBand
-          title="Une panne de ventilation ?"
-          text="Appelez-nous pour un diagnostic — le délai d’intervention est fixé après le relevé."
+          title={content.band.title}
+          text={content.band.text}
           href={cta.call.href}
           label={cta.call.label}
         />
       ) : (
         <CtaBand
-          title="Un bâtiment à ventiler ?"
-          text="Décrivez le bâtiment, le besoin et le délai — nous revenons vers vous."
+          title={content.band.title}
+          text={content.band.text}
           href={contactHref}
         />
       )}

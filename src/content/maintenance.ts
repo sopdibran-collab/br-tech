@@ -4,62 +4,62 @@ import type { ServicePageContent } from "@/content/types";
 export const maintenancePage: ServicePageContent = {
   path: "/maintenance",
   title: "Entretien VMC Suisse romande",
-  description: `Maintenance et entretien de VMC dans les ${site.serviceZone.display}, depuis Renens. Contrats, filtres, débits, nettoyage de conduits.`,
+  description: `Entretien de VMC dans les ${site.serviceZone.display}, depuis Renens. Contrats, filtres, débits, nettoyage de gaines.`,
   h1: "Maintenance et entretien de VMC",
-  lead: `La performance d’une VMC (débits, filtres, hygiène des réseaux) se tient par un suivi. BR Tech Sàrl propose l’entretien et le contrat depuis Renens, dans les ${site.serviceZone.display}.`,
+  lead: `Changement des filtres, contrôle des débits, hygiène des gaines. BR Tech Sàrl tient des contrats d’entretien depuis Renens, dans les ${site.serviceZone.display}.`,
   serviceName: "Maintenance et entretien de VMC",
   contactType: "maintenance",
   includeLausanne: true,
   audience: {
     professionals:
-      "Planning d’entretien pour immeubles et tertiaire, compte-rendu simple — un interlocuteur sur le lot air pour régies, promoteurs et entreprises générales.",
+      "Planning des passages, filtres, débits, compte-rendu par bâtiment.",
     individuals:
-      "Filtres et réseau suivis pour garder un air sain au quotidien, avec un rythme fixé dans le contrat.",
+      "En logement, le contrat indique à quel rythme les filtres sont changés et si les débits sont mesurés.",
   },
   sections: [
     {
-      title: "Pourquoi un contrat",
+      title: "Contrat",
       answer:
-        "La performance (débits, filtres, hygiène des réseaux) se maintient par un suivi régulier.",
-      body: "Sans passages documentés, les filtres s’encrassent et les débits chutent. Le contrat fixe le rythme et le périmètre, lisible pour une régie comme pour un particulier.",
+        "Le contrat fixe le rythme des passages et la liste de ce qui est contrôlé : filtres, bouches, débits.",
+      body: "Sans passage, les filtres s’encrassent et les débits baissent. Le périmètre écrit est le même type de document pour une régie et pour un logement.",
     },
     {
       title: "Fréquence",
       answer:
-        "Il n’existe pas une fréquence légale unique : le rythme est fixé par le fabricant et le contrat d’entretien (souvent au moins un passage filtres par an en logement).",
-      body: "Un usage intensif, un environnement poussiéreux ou un cahier des charges plus exigeant peuvent justifier des passages plus rapprochés. Nous respectons les consignes du fabricant et les fixons dans le contrat.",
+        "Il n’existe pas une fréquence légale unique. Le rythme vient du fabricant et du contrat. En logement, le passage filtres est souvent annuel.",
+      body: "Un local poussiéreux, un usage continu ou un dossier plus exigeant rapprochent les passages. La consigne du fabricant est recopiée dans le contrat.",
     },
     {
-      title: "Ce qui est contrôlé",
+      title: "Contrôles",
       answer:
-        "Filtres, bouches, débits ; l’hygiène des réseaux aérauliques conditionne la qualité de l’air, ce n’est pas un nettoyage de locaux.",
-      body: "Selon le contrat : contrôle visuel, remplacement ou nettoyage des filtres, relevé de débits lorsque prévu, observations écrites. Le nettoyage de conduits, quand il est nécessaire, peut être inclus au contrat ou proposé en complément. Nous ne traitons pas le chauffage, la climatisation ni la plomberie.",
+        "Filtres, bouches, débits. L’hygiène des gaines concerne l’air qui circule, pas le ménage des locaux.",
+      body: "Selon le contrat : contrôle visuel, remplacement ou nettoyage des filtres, relevé de débits si prévu, notes écrites. Le nettoyage des gaines est inclus ou chiffré à part.",
     },
     {
-      title: "Processus et livrables",
+      title: "Compte-rendu",
       answer:
-        "Planification du passage, intervention sur site, compte-rendu simple, suite éventuelle (pièces, nettoyage de conduits, reprise).",
-      body: "Pour un parc ou un immeuble, les passages et les observations restent traçables. Pour un logement, le compte-rendu reste lisible sans jargon. En cas de panne, le dépannage a sa propre page.",
+        "Rendez-vous, passage, compte-rendu. Suite éventuelle : pièce, nettoyage de gaine, dépannage.",
+      body: "Le compte-rendu note ce qui a été fait et ce qui reste ouvert. Une panne suit la page Dépannage.",
     },
     {
-      title: "Cadre normatif (référence métier)",
+      title: "Normes et contrat",
       answer:
-        "Le suivi d’une installation d’habitation s’inscrit notamment dans le cadre SIA 382/5:2021 et des bases SIA 382/1 ; l’humidité et le climat intérieur relèvent aussi de la SIA 180.",
-      body: "Ces normes aident à lire débits, filtres et hygiène de réseau dans le suivi. Les exigences énergétiques cantonales concernent le bâtiment ; elles ne se substituent pas au contrat d’entretien.",
+        "La fréquence n’est pas fixée par une norme unique. Le contrat et la notice du fabricant priment.",
+      body: "La SIA 382/1, la SIA 382/5 en habitation et la SIA 180 aident à lire les débits et l’humidité quand le dossier s’y réfère. Elles ne remplacent pas le contrat d’entretien.",
     },
   ],
   faq: [
     {
       q: "À quelle fréquence entretenir une VMC en Suisse ?",
-      a: "Il n’existe pas une fréquence légale unique : le rythme est fixé par le fabricant et le contrat d’entretien (souvent au moins un passage filtres par an en logement).",
+      a: "Il n’existe pas une fréquence légale unique. Le rythme est fixé par le fabricant et par le contrat. En logement, le passage filtres est souvent annuel.",
     },
     {
       q: "Faut-il un contrat d’entretien après l’installation ?",
-      a: "Oui. Un suivi régulier maintient débits, filtres et hygiène des réseaux. BR Tech propose l’entretien et le contrat après l’installation.",
+      a: "Un suivi tient les débits, les filtres et l’état des gaines. BR Tech propose ce contrat après l’installation. Le contenu et le rythme sont écrits dedans.",
     },
     {
       q: "Le nettoyage des conduits fait-il partie de la ventilation ?",
-      a: "L’hygiène des réseaux aérauliques conditionne la qualité de l’air ; ce n’est pas un nettoyage de locaux. Quand un nettoyage de conduits est nécessaire, il peut être inclus au contrat ou proposé en complément.",
+      a: "Le nettoyage des gaines porte sur le réseau d’air, pas sur les sols ou les vitres. Il est inclus au contrat ou chiffré à part, selon l’encrassement.",
     },
   ],
   related: [
@@ -67,4 +67,8 @@ export const maintenancePage: ServicePageContent = {
     { label: "VMC double flux", href: "/services/double-flux" },
     { label: "Demander un devis", href: "/contact?type=maintenance" },
   ],
+  band: {
+    title: "Un contrat d’entretien",
+    text: "Indiquez le nombre de monoblocs ou de logements, et l’accès au local technique.",
+  },
 };

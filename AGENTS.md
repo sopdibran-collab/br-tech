@@ -8,6 +8,18 @@ GitHub : `https://github.com/sopdibran-collab/br-tech`
 
 ---
 
+## Règle éditoriale (textes publiés)
+
+Obligatoire sur les pages, les maquettes, les specs et les prompts de ce repo.
+
+- Ne jamais inventer, compléter ou réécrire une phrase lorsque le texte final est fourni dans un prompt.
+- Interdiction absolue des clichés IA (« Un seul interlocuteur du début à la fin », « accompagnement sur mesure », « savoir-faire reconnu », « solutions clés en main / adaptées à vos besoins », « excellence », tournures « pas seulement X, mais aussi Y », tirets cadratins abusifs, symétrie mécanique des blocs).
+- Aucun fait inventé sur l'entreprise ni aucun logo SIA/AEAI/SUVA/Suissetec sans statut prouvé.
+
+Le métier publié est la ventilation : installation et réglage de double flux (monoblocs), gaines, extraction, mise en service et entretien, pour des bâtiments résidentiels, commerciaux et industriels. Pas de page par commune. Affirmer ce périmètre positivement : ne pas écrire « pas de chauffage / climatisation / plomberie », ni « lot air uniquement » (décision du 2026-09-20).
+
+---
+
 ## 1. Rôles des outils (ne pas inverser)
 
 | Outil | Rôle | Interdit |
@@ -144,3 +156,13 @@ Repo Engine : `/Users/dibransopj/Documents/WEBDEV/swiss-construction-intelligenc
 ## 8. Capture chat
 
 Infos client reçues ici → classer d’abord dans le vault (`02 System/Cursor/03 - Capture client chat.md`), puis refléter dans `.cursor/project-context/` et `STATUS.md`.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+# This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->

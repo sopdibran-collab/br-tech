@@ -16,6 +16,6 @@ export const privacy = {
     `Les données du formulaire de contact (nom, société, téléphone, e-mail, localisation, message) sont utilisées uniquement pour traiter votre demande. Responsable : ${site.legalName}, ${formatAddress()}.`,
     `Base : exécution de mesures précontractuelles à votre demande, conformément à la nLPD. Destinataire : l’entreprise. Pas de revente. Durée : le temps du traitement de la demande, puis suppression ou archivage selon obligations légales.`,
     `Vous pouvez demander l’accès, la rectification ou la suppression en écrivant à ${site.email}.`,
-    "Ce site v1 n’utilise pas de cookies de mesure d’audience. Si des outils d’analyse sont ajoutés plus tard, un consentement sera demandé.",
+    "Ce site n’utilise pas de cookies de mesure d’audience. Si un outil d’analyse est ajouté plus tard, aucune mesure ne démarre avant le consentement.",
   ],
 };

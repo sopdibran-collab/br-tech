@@ -2,14 +2,15 @@ import { site } from "@/config/site";
 
 export const contactCopy = {
   title: "Contact",
-  lead: `Demandez un devis, une étude ou une visite technique pour un logement, un immeuble ou un chantier dans les ${site.serviceZone.display}.`,
-  aeo: "Le devis suit la compréhension du besoin, et une visite technique si elle est nécessaire. Étude et élaboration de plans sur demande.",
+  lead: `Devis, étude ou visite technique pour un logement, un immeuble, des bureaux ou un site industriel dans les ${site.serviceZone.display}.`,
+  aeo: "Le devis est établi une fois le besoin compris. La visite a lieu quand il faut voir le bâtiment. Étude et plans sur demande.",
   success:
-    "Merci. Votre demande a bien été envoyée. Nous vous répondrons dans les meilleurs délais.",
+    "Votre demande est envoyée. Nous répondons du lundi au vendredi, de 7h00 à 17h00.",
   error: "Vérifiez les champs marqués, puis renvoyez.",
   consent:
     "J’accepte que BR Tech Sàrl utilise ces données pour traiter ma demande (nLPD).",
-  placeholderMessage: "Décrivez le bâtiment, le besoin et le délai souhaité.",
+  placeholderMessage:
+    "Bâtiment, usage, délai, et accès au local technique si vous le connaissez.",
   metaTitle: "Devis ventilation Suisse romande",
-  metaDescription: `Demander un devis ou planifier une visite technique — ventilation à Renens et dans les ${site.serviceZone.display}. BR Tech Sàrl.`,
+  metaDescription: `Devis ou visite technique, ventilation à Renens et dans les ${site.serviceZone.display}. BR Tech Sàrl.`,
 } as const;

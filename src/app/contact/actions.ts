@@ -162,7 +162,7 @@ export async function submitContact(
       return {
         ok: false,
         errors: {
-          form: "L’envoi a échoué. Réessayez dans un instant, ou écrivez-nous à info@brtech.ch.",
+          form: "L’envoi a échoué. Écrivez à info@brtech.ch ou appelez.",
         },
       };
     }
@@ -171,7 +171,7 @@ export async function submitContact(
     return {
       ok: false,
       errors: {
-        form: "L’envoi a échoué. Réessayez dans un instant, ou écrivez-nous à info@brtech.ch.",
+        form: "L’envoi a échoué. Écrivez à info@brtech.ch ou appelez.",
       },
     };
   }

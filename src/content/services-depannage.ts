@@ -7,51 +7,51 @@ export const depannagePage: ServicePageContent = {
   description:
     "Dépannage de ventilation à Renens : diagnostic et remise en service du réseau d’air. BR Tech Sàrl.",
   h1: "Dépannage de ventilation à Renens",
-  lead: `BR Tech Sàrl intervient sur les pannes de ventilation depuis son siège à Renens (${site.address.street}). Diagnostic, réparation de conduits et bouches, remise en service du réseau d’air. Le délai d’intervention est fixé après le diagnostic. Zone : ${site.serviceZone.display}.`,
+  lead: `Diagnostic et remise en service depuis le siège de Renens (${site.address.street}). Réparation de gaines et de bouches, ou devis de remplacement si le monobloc est en cause. Le délai est fixé après le diagnostic. Zone : ${site.serviceZone.display}.`,
   serviceName: "Dépannage de ventilation",
   contactType: "depannage",
   includeLausanne: true,
   audience: {
     professionals:
-      "Diagnostic du réseau d’air, remise en service documentée — pour régies, promoteurs, entreprises générales et interlocuteurs de chantier.",
+      "Relevé du caisson, des gaines et des bouches, puis réparation ou devis de remplacement. Constat écrit.",
     individuals:
-      "Nous identifions la panne et remettons l’air en route après visite. Le délai d’intervention est fixé après le diagnostic.",
+      "Visite, recherche de la panne, réparation ou devis si l’appareil est à remplacer. Le délai est fixé après le diagnostic.",
   },
   sections: [
     {
       title: "Quand appeler",
       answer:
-        "L’air vicié (CO₂, odeurs, humidité), le bruit inhabituel, la perte de débit ou une hygrométrie qui dérive justifient un diagnostic du réseau.",
-      body: "Une aération ponctuelle ne remplace pas un renouvellement d’air mécanique adapté ni l’entretien des filtres et des bouches. Nous relevons le réseau avant de préconiser une réparation ou un remplacement. Le délai d’intervention est fixé une fois le besoin compris.",
+        "Air vicié, bruit nouveau, débit en baisse ou humidité qui monte : le réseau doit être vu.",
+      body: "Ouvrir les fenêtres un moment ne remet pas les débits d’une VMC encrassée. Nous relevons le caisson, les filtres, les gaines et les bouches avant de proposer une réparation ou un remplacement.",
     },
     {
-      title: "Ce que nous faisons",
+      title: "Diagnostic et réparation",
       answer:
-        "Relevé sur place, identification de la cause, réparation ciblée des conduits ou bouches, ou préconisation de remplacement, puis remise en service du réseau d’air.",
-      body: "Selon l’état du caisson, des bouches et des gaines, l’intervention reste un dépannage ou bascule vers une rénovation aéraulique. L’offre le dit clairement. Livrables typiques : constat, actions réalisées, observations utiles pour la suite (entretien ou reprise). Nous ne traitons pas le chauffage, la climatisation ni la plomberie.",
+        "Relevé sur place, cause, réparation des gaines ou des bouches, ou préconisation de remplacement, puis remise en service.",
+      body: "Si le monobloc est hors service, l’offre dit s’il s’agit d’une réparation ou d’un remplacement. Écrit remis : constat, travaux faits, suite utile (entretien ou reprise).",
     },
     {
-      title: "Renens et zone d’intervention",
-      answer: `BR Tech Sàrl a son siège à Renens (VD), ${site.address.street}, ${site.address.postalCode}, et intervient dans les ${site.serviceZone.display}.`,
-      body: `Siège à Renens (${site.address.street}, ${site.address.postalCode}). Zone d’intervention : ${site.serviceZone.display}.`,
+      title: "Depuis Renens",
+      answer: `Siège à Renens (VD), ${site.address.street}, ${site.address.postalCode}. Interventions dans les ${site.serviceZone.display}.`,
+      body: "Du lundi au vendredi, de 7h00 à 17h00. Téléphone ou formulaire.",
     },
     {
-      title: "Cadre normatif (référence métier)",
+      title: "Ce que le diagnostic compare",
       answer:
-        "Le diagnostic et la remise en service s’inscrivent dans le même cadre métier que l’installation : SIA 382/1 (bases et exigences), SIA 382/5:2021 pour l’habitation, SIA 180 pour humidité et climat intérieur.",
-      body: "Ces références aident à lire débits, hygiène de réseau et confort lors du diagnostic et de la remise en service.",
+        "Débits mesurés, état des filtres, bruit, traces d’humidité. S’il existe un dossier, comparaison avec les débits prévus.",
+      body: "La SIA 382/1, la SIA 382/5 en habitation et la SIA 180 servent à lire ces mesures quand le projet s’y réfère.",
     },
     {
-      title: "Après la panne",
+      title: "Entretien après réparation",
       answer:
-        "Un contrat d’entretien limite les pannes répétées liées aux filtres, aux débits et à l’hygiène de réseau.",
-      body: "Après le dépannage, un entretien régulier peut limiter les pannes liées aux filtres et aux débits. Voir l’offre maintenance.",
+        "Un contrat reprend ensuite les filtres et les débits, à l’intervalle fixé avec le fabricant.",
+      body: "La page Maintenance décrit le contenu d’un passage et le compte-rendu.",
     },
   ],
   faq: [
     {
       q: "Air vicié : que faire avec une VMC ?",
-      a: "L’air vicié (CO₂, odeurs, humidité) se traite par un renouvellement d’air mécanique adapté et un entretien (filtres, bouches), pas seulement par une aération ponctuelle.",
+      a: "CO₂, odeurs ou humidité persistante : contrôler le renouvellement mécanique, les filtres et les bouches. Aérer un moment ne rétablit pas un débit de VMC.",
     },
     {
       q: "Qui intervient à Renens ?",
@@ -59,7 +59,7 @@ export const depannagePage: ServicePageContent = {
     },
     {
       q: "L’humidité dans un appartement vient-elle d’un défaut de ventilation ?",
-      a: "Un renouvellement d’air insuffisant favorise l’humidité et les moisissures ; une VMC dimensionnée et entretenue évacue la vapeur d’eau, sans remplacer un diagnostic de l’enveloppe. La SIA 180 traite notamment protection thermique, humidité et climat intérieur.",
+      a: "Un renouvellement d’air insuffisant favorise l’humidité. Une VMC dimensionnée et entretenue évacue la vapeur d’eau. Cela ne remplace pas un diagnostic de l’enveloppe. La SIA 180 traite la protection thermique, l’humidité et le climat intérieur.",
     },
   ],
   related: [
@@ -67,4 +67,8 @@ export const depannagePage: ServicePageContent = {
     { label: "Maintenance", href: "/maintenance" },
     { label: "Demander un devis", href: "/contact?type=depannage" },
   ],
+  band: {
+    title: "Une panne de ventilation ?",
+    text: "Appelez. Le délai d’intervention est fixé après le diagnostic.",
+  },
 };
